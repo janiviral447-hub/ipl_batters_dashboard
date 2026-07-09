@@ -1,15 +1,15 @@
 # ipl_batters_dashboard
 Developed a broadcast‑style IPL analytics dashboard in Power BI, featuring Orange Cap and Purple Cap highlights with dynamic slicers and interactive buttons. Designed a professional header layout to showcase team and player performance trends. 
 
-# 🏏 IPL 2025 Batting Dashboard | Power BI
+# IPL 2025 Batting Dashboard | Power BI
 
-## 📌 Project Overview
+## Project Overview
 
 The **IPL 2025 Batting Dashboard** is an interactive Power BI report designed to analyze the batting performance of players throughout the IPL 2025 season. It provides comprehensive insights into player statistics, team performance, boundaries, highest individual scores, and batting milestones through dynamic visualizations and filters.
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 * Analyze player batting performance across IPL 2025.
 * Compare total runs scored by players and teams.
@@ -20,7 +20,7 @@ The **IPL 2025 Batting Dashboard** is an interactive Power BI report designed to
 
 ---
 
-## 🛠 Tools & Technologies
+## Tools & Technologies
 
 * Power BI Desktop
 * Power Query
@@ -30,9 +30,9 @@ The **IPL 2025 Batting Dashboard** is an interactive Power BI report designed to
 
 ---
 
-# 📊 Dashboard Components
+# Dashboard Components
 
-## 1️⃣ KPI Cards
+## 1️ KPI Cards
 
 The dashboard includes three key performance indicators:
 
@@ -44,7 +44,7 @@ These KPIs provide a quick summary of the tournament's batting achievements.
 
 ---
 
-## 2️⃣ Interactive Slicers
+## 2️ Interactive Slicers
 
 Users can filter the dashboard using:
 
@@ -55,7 +55,7 @@ All visualizations update dynamically based on the selected filters.
 
 ---
 
-## 3️⃣ Batting Milestones
+## 3️ Batting Milestones
 
 This section displays the number of:
 
@@ -66,7 +66,7 @@ for selected players, enabling quick comparison of batting consistency.
 
 ---
 
-## 4️⃣ Count of 50s & 100s by Team
+## 4️ Count of 50s & 100s by Team
 
 **Visualization:** Pie Chart
 
@@ -74,7 +74,7 @@ Shows how batting milestones are distributed among IPL teams, helping identify t
 
 ---
 
-## 5️⃣ Total Runs by Team
+## 5️ Total Runs by Team
 
 **Visualization:** Treemap
 
@@ -82,7 +82,7 @@ Displays total runs scored by each team. Larger blocks represent teams contribut
 
 ---
 
-## 6️⃣ Total Runs by Player
+## 6️ Total Runs by Player
 
 **Visualization:** Horizontal Bar Chart
 
@@ -105,7 +105,7 @@ This chart helps identify the tournament's leading run scorers.
 
 ---
 
-## 7️⃣ Boundary Analysis
+## 7️ Boundary Analysis
 
 **Visualization:** Stacked Column Chart
 
@@ -120,13 +120,13 @@ This analysis highlights batting style, showing whether players rely more on pow
 
 ---
 
-## 8️⃣ Featured Player Section
+## 8️ Featured Player Section
 
 Displays the selected player's image along with total runs, creating an engaging and personalized dashboard experience.
 
 ---
 
-# 📈 Business Insights
+# Business Insights
 
 * Identifies the leading run scorers of IPL 2025.
 * Compares batting contributions across all teams.
@@ -137,7 +137,7 @@ Displays the selected player's image along with total runs, creating an engaging
 
 ---
 
-# 📊 Power BI Features Used
+# Power BI Features Used
 
 * KPI Cards
 * Treemap
@@ -152,7 +152,7 @@ Displays the selected player's image along with total runs, creating an engaging
 
 ---
 
-# 💡 Skills Demonstrated
+# Skills Demonstrated
 
 * Data Cleaning & Transformation
 * Data Modeling
@@ -165,6 +165,6 @@ Displays the selected player's image along with total runs, creating an engaging
 
 ---
 
-# 🚀 Conclusion
+# Conclusion
 
 This IPL 2025 Batting Dashboard transforms raw cricket statistics into meaningful, interactive insights. It enables users to explore player performances, compare teams, analyze batting milestones, and evaluate scoring trends through a visually appealing and user-friendly Power BI dashboard, showcasing practical skills in sports analytics and business intelligence.
